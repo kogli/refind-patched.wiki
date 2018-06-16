@@ -7,7 +7,7 @@ This commit resolves an issue I had with rEFInd on Manjaro.
 Consider this scenario: Two initramfs files for a single kernel, both with the same version string, one of them just ends with `-fallback.img`:
 
 ```bash
-$ LANG=en_US-UTF-8 ls -l /boot
+$ ls -l /boot
 total 130393
 drwxr-xr-x 3 root root     1024 Jan  1  1970 efi
 drwxr-xr-x 1 root root       72 Jun 15 18:44 grub
