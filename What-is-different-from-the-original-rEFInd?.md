@@ -1,6 +1,6 @@
 Welcome to the refind-patched wiki! Let me walk you through the differences with original rEFInd commit by commit.
 
-## b916de65adc1a19b5eca16ea442a948d5a370c79
+## [b916de65adc1a19b5eca16ea442a948d5a370c79](https://github.com/kogli/refind-patched/commit/b916de65adc1a19b5eca16ea442a948d5a370c79)
 
 This commit resolves an issue I had with rEFInd on Manjaro.
 
@@ -24,7 +24,7 @@ Up until now rEFInd would only look for the file with the longest version match,
 
 This patched rEFInd version chooses the file with the shortest name whenever there are multiple initramfs files with the same kernel version. It's perfectly logical. In such scenario, the fallback version is never chosen, while at the same time current rEFInd's behavior is unmodified.
 
-## 8525da31174d2e1ca262c3be650cfe99e12f4791
+## [8525da31174d2e1ca262c3be650cfe99e12f4791](https://github.com/kogli/refind-patched/commit/8525da31174d2e1ca262c3be650cfe99e12f4791)
 
 This commit adds the ability to use an `initrd=%s.img` variable in the `refind_linux.conf` file.
 This allows us to do this:
